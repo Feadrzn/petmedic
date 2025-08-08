@@ -1,0 +1,177 @@
+/* ========================================
+   ESTILOS DE PROTECCIÓN - PET MEDIC
+   (Versión limpia sin efectos visuales)
+   ======================================== */
+
+/* Protección contra selección de texto - DESACTIVADA para mejor UX */
+* {
+    -webkit-user-select: auto !important;
+    -moz-user-select: auto !important;
+    -ms-user-select: auto !important;
+    user-select: auto !important;
+}
+
+/* Permitir selección en campos de entrada */
+input, textarea, select {
+    -webkit-user-select: text !important;
+    -moz-user-select: text !important;
+    -ms-user-select: text !important;
+    user-select: text !important;
+}
+
+/* Protección contra arrastrar elementos - DESACTIVADA */
+img, a, div, span, p, h1, h2, h3, h4, h5, h6 {
+    -webkit-user-drag: auto !important;
+    -khtml-user-drag: auto !important;
+    -moz-user-drag: auto !important;
+    -o-user-drag: auto !important;
+    user-drag: auto !important;
+}
+
+/* Protección contra clic derecho - MANTENIDA */
+body {
+    -webkit-touch-callout: none !important;
+}
+
+/* MARCA DE AGUA ELIMINADA - No más líneas de fondo */
+
+/* Protección adicional para imágenes - DESACTIVADA */
+img {
+    pointer-events: auto;
+    -webkit-touch-callout: auto;
+    -webkit-user-select: auto;
+    -khtml-user-select: auto;
+    -moz-user-select: auto;
+    -ms-user-select: auto;
+    user-select: auto;
+}
+
+/* Permitir clics en imágenes que son enlaces */
+a img {
+    pointer-events: auto;
+}
+
+/* Protección contra herramientas de desarrollador - MANTENIDA */
+@media screen and (max-width: 1px) {
+    body {
+        display: none !important;
+    }
+}
+
+/* Protección contra impresión - DESACTIVADA */
+@media print {
+    body {
+        display: block !important;
+    }
+    
+    * {
+        display: auto !important;
+    }
+}
+
+/* Animaciones para mensajes de protección */
+@keyframes slideIn {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideOut {
+    from {
+        transform: translateX(0);
+        opacity: 1;
+    }
+    to {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+}
+
+/* Estilos para mensajes de protección */
+.protection-message {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: #dc3545;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    z-index: 999999;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    animation: slideIn 0.3s ease;
+    max-width: 300px;
+    word-wrap: break-word;
+}
+
+/* Protección contra copiar texto en mensajes */
+.protection-message::selection {
+    background: transparent;
+}
+
+.protection-message::-moz-selection {
+    background: transparent;
+}
+
+/* MODO DE EMERGENCIA ELIMINADO - No más blur */
+
+/* Protección contra herramientas de desarrollador móviles */
+@media (max-width: 768px) {
+    .protection-message {
+        top: 10px;
+        right: 10px;
+        left: 10px;
+        max-width: none;
+    }
+}
+
+/* Protección contra extensiones de navegador */
+@media (min-width: 1px) {
+    body {
+        min-height: 100vh;
+    }
+}
+
+/* Protección contra screenshots - DESACTIVADA */
+@media screen and (max-resolution: 1dpi) {
+    body {
+        display: block;
+    }
+}
+
+/* Protección contra robots y crawlers - DESACTIVADA */
+@media (prefers-reduced-motion: no-preference) {
+    .protected-content {
+        animation: auto !important;
+    }
+}
+
+/* Protección contra selección de texto en elementos específicos - DESACTIVADA */
+.no-select {
+    -webkit-user-select: auto !important;
+    -moz-user-select: auto !important;
+    -ms-user-select: auto !important;
+    user-select: auto !important;
+    -webkit-touch-callout: auto !important;
+    -webkit-user-drag: auto !important;
+}
+
+/* Protección contra herramientas de desarrollador avanzadas - MANTENIDA */
+@media (min-width: 0px) and (max-width: 0px) {
+    body {
+        display: none !important;
+    }
+}
+
+/* Protección contra herramientas de análisis - DESACTIVADA */
+@media (max-width: 0px) {
+    * {
+        display: auto !important;
+    }
+}
