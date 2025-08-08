@@ -1,0 +1,1567 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes, viewport-fit=cover"
+    />
+    <meta name="author" content="Felix - F Tech Solution" />
+    <meta
+      name="description"
+      content="Veterinaria Pet Medic - Cuidado profesional para tus mascotas en Lima, Perú. Consultas, vacunación, cirugías y más con amor y experiencia."
+    />
+    <meta
+      name="keywords"
+      content="veterinaria, mascotas, Lima, consulta veterinaria, vacunación, cirugías, Pet Medic"
+    />
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+    <meta name="theme-color" content="#4caf50" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Pet Medic" />
+    <meta name="msapplication-TileColor" content="#4caf50" />
+    <meta name="msapplication-config" content="/browserconfig.xml" />
+    <meta name="language" content="es" />
+    <meta name="geo.region" content="PE" />
+    <meta name="geo.placename" content="Lima" />
+    <meta name="geo.position" content="-12.036224;-77.063448" />
+    <meta name="ICBM" content="-12.036224, -77.063448" />
+    <link rel="canonical" href="https://petmedic.com/" />
+    <link rel="alternate" hreflang="es" href="https://petmedic.com/" />
+    <link rel="alternate" hreflang="es-PE" href="https://petmedic.com/" />
+    <link rel="alternate" hreflang="x-default" href="https://petmedic.com/" />
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#4caf50" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Pet Medic" />
+    <link rel="apple-touch-icon" href="img/logo.png" />
+
+    <title>🐾 Veterinaria Pet Medic | Cuidado Profesional para Mascotas</title>
+
+    <!-- Preload Critical Resources -->
+    <link
+      rel="preload"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&display=swap"
+      as="style"
+    />
+    <link rel="preload" href="css/style.css" as="style" />
+    <link rel="preload" href="img/logo.png" as="image" />
+
+    <!-- Icons -->
+    <link rel="icon" href="img/petmedic.ico" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="img/logo.png" />
+
+    <!-- Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+
+    <!-- CSS Crítico Inline -->
+    <style>
+      /* CSS crítico cargado inline para mejor performance */
+      @import url('css/critical.css');
+    </style>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css" media="print" onload="this.media='all'" />
+    
+    <!-- CSS de Protección -->
+    <link rel="stylesheet" href="css/protection.css" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://petmedic.com/" />
+    <meta
+      property="og:title"
+      content="Veterinaria Pet Medic - Cuidado profesional para tus mascotas"
+    />
+    <meta
+      property="og:description"
+      content="Atención veterinaria con calidad, calidez y compromiso. ¡Cuidamos a tu mascota como familia!"
+    />
+    <meta property="og:image" content="img/logo.png" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://petmedic.com/" />
+    <meta
+      property="twitter:title"
+      content="Veterinaria Pet Medic - Cuidado profesional para tus mascotas"
+    />
+    <meta
+      property="twitter:description"
+      content="Atención veterinaria con calidad, calidez y compromiso. ¡Cuidamos a tu mascota como familia!"
+    />
+    <meta property="twitter:image" content="img/logo.png" />
+  </head>
+
+  <body class="fade-in">
+    <!-- Loading Screen -->
+    <div
+      id="loadingScreen"
+      class="position-fixed top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center"
+      style="background: var(--gradient-primary); z-index: 9999"
+    >
+      <div class="text-center text-white">
+        <div
+          class="spinner-border mb-3"
+          role="status"
+          style="width: 3rem; height: 3rem"
+        >
+          <span class="visually-hidden">Cargando...</span>
+        </div>
+        <h5 class="fw-bold">Pet Medic</h5>
+        <p>Cargando experiencia premium...</p>
+      </div>
+    </div>
+
+    <!-- NAVBAR PREMIUM -->
+    <nav
+      class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top"
+      id="mainNavbar"
+    >
+      <div class="container">
+        <a
+          class="navbar-brand d-flex align-items-center slide-in-left"
+          href="#home"
+        >
+          <img
+            src="img/logo.png"
+            alt="Logo Pet Medic - Veterinaria profesional en Lima"
+            class="me-2 logo-navbar"
+            loading="eager"
+          />
+          <span class="fw-bold gradient-text">Pet Medic</span>
+        </a>
+
+        <button
+          class="navbar-toggler border-0"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <i class="fas fa-bars"></i>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="#home">
+                <i class="fas fa-home me-2"></i>Inicio
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="nosotros.html">
+                <i class="fas fa-heart me-2"></i>Nosotros
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="servicios.html">
+                <i class="fas fa-stethoscope me-2"></i>Servicios
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="blog.html">
+                <i class="fas fa-newspaper me-2"></i>Blog
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contacto.html">
+                <i class="fas fa-phone me-2"></i>Contacto
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="ubicacion.html">
+                <i class="fas fa-map-marker-alt me-2"></i>Ubicación
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO PREMIUM -->
+    <header id="home" class="hero-section d-flex align-items-center">
+      <div class="container-fluid text-center position-relative">
+        <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+          <span
+            class="badge glass-effect mb-3 bounce-in"
+            style="animation-delay: 0.2s"
+          >
+            <i class="fas fa-paw me-2"></i>¡Cuidamos a tu mascota como familia!
+          </span>
+          <h1 class="display-3 fw-bold mb-4 text-shadow-dark slide-in-down">
+            Bienvenido a <span class="gradient-text">Pet Medic</span>
+          </h1>
+          <p class="lead mb-5 slide-in-right" style="animation-delay: 0.6s">
+            <i class="fas fa-heart text-danger me-2"></i>
+            Amamos a tus mascotas tanto como tú
+          </p>
+          <div
+            class="d-flex flex-column flex-sm-row gap-3 justify-content-center zoom-in"
+            style="animation-delay: 0.8s"
+          >
+            <a href="servicios.html" class="btn btn-hero btn-lg">
+              <i class="fas fa-calendar-check me-2"></i>Ver Servicios
+            </a>
+            <a
+              href="https://wa.me/51924809371"
+              class="btn btn-secundario btn-lg"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fab fa-whatsapp me-2"></i>Contactar Ahora
+            </a>
+          </div>
+        </div>
+      </div>
+      <!-- Floating Elements -->
+      <div
+        class="position-absolute"
+        style="top: 10%; left: 10%; animation: pulse 3s infinite"
+      >
+        <i class="fas fa-paw text-white opacity-25" style="font-size: 2rem"></i>
+      </div>
+      <div
+        class="position-absolute"
+        style="top: 20%; right: 15%; animation: pulse 3s infinite 1s"
+      >
+        <i
+          class="fas fa-heart text-white opacity-25"
+          style="font-size: 1.5rem"
+        ></i>
+      </div>
+      <div
+        class="position-absolute"
+        style="bottom: 20%; left: 20%; animation: pulse 3s infinite 2s"
+      >
+        <i
+          class="fas fa-dog text-white opacity-25"
+          style="font-size: 1.8rem"
+        ></i>
+      </div>
+    </header>
+
+    <main>
+      <!-- NOSOTROS PREMIUM -->
+      <section id="nosotros" class="py-5 bg-light">
+        <div class="container">
+          <div class="row align-items-center g-5">
+            <div class="col-lg-6" data-aos="fade-right">
+              <span class="badge bg-success mb-3">
+                <i class="fas fa-users me-2"></i>Nuestro Equipo
+              </span>
+              <h2 class="section-title text-start">¿Quiénes somos?</h2>
+              <p class="lead mb-4">
+                En Pet Medic nos apasiona cuidar a quienes más amas. Con más de
+                10 años de experiencia, brindamos atención veterinaria con
+                calidad, calidez y compromiso.
+              </p>
+              <p class="mb-4">
+                Nuestro equipo está formado por profesionales dedicados a la
+                salud y bienestar de tus mascotas, utilizando tecnología de
+                vanguardia y protocolos internacionales.
+              </p>
+              <a href="nosotros.html" class="btn btn-secundario">
+                <i class="fas fa-info-circle me-2"></i>Conócenos más
+              </a>
+            </div>
+            <div class="col-lg-6 text-center" data-aos="fade-left">
+              <div class="position-relative">
+                <img
+                  src="img/equipo.jpg"
+                  alt="Equipo veterinario Pet Medic trabajando con mascotas"
+                  class="img-fluid rounded-4 shadow-lg glow-green"
+                  style="max-height: 400px; object-fit: cover"
+                  loading="lazy"
+                />
+                <div
+                  class="position-absolute top-0 start-0 badge bg-warning m-3"
+                >
+                  <i class="fas fa-award me-2"></i>+10 años
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Values Cards -->
+          <div class="row text-center mt-5">
+            <div class="col-md-4 mb-4" data-aos="zoom-in" data-aos-delay="100">
+              <div class="card h-100 border-0 shadow-sm card-service">
+                <div class="card-body">
+                  <div class="display-4 mb-3">
+                    <i class="fas fa-heart text-danger"></i>
+                  </div>
+                  <h5 class="card-title gradient-text">
+                    Amor por los animales
+                  </h5>
+                  <p class="card-text">
+                    Tratamos a cada mascota como parte de nuestra familia con
+                    dedicación y cariño.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4 mb-4" data-aos="zoom-in" data-aos-delay="200">
+              <div class="card h-100 border-0 shadow-sm card-service">
+                <div class="card-body">
+                  <div class="display-4 mb-3">
+                    <i class="fas fa-user-md text-primary"></i>
+                  </div>
+                  <h5 class="card-title gradient-text">Profesionalismo</h5>
+                  <p class="card-text">
+                    Veterinarios certificados y apasionados por su vocación de
+                    salvar vidas.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4 mb-4" data-aos="zoom-in" data-aos-delay="300">
+              <div class="card h-100 border-0 shadow-sm card-service">
+                <div class="card-body">
+                  <div class="display-4 mb-3">
+                    <i class="fas fa-microscope text-success"></i>
+                  </div>
+                  <h5 class="card-title gradient-text">Tecnología moderna</h5>
+                  <p class="card-text">
+                    Equipos actualizados y protocolos de vanguardia para el
+                    mejor cuidado.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SERVICIOS PREMIUM -->
+      <section id="servicios" class="py-5">
+        <div class="container">
+          <div class="text-center mb-5">
+            <span class="badge bg-info mb-3">
+              <i class="fas fa-stethoscope me-2"></i>Nuestros Servicios
+            </span>
+            <h2 class="section-title">Atención Integral</h2>
+            <p class="section-subtitle">
+              Cuidado completo para tus mascotas con calidad, cariño y
+              experiencia profesional.
+            </p>
+          </div>
+
+          <div class="row g-4">
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+              <div class="card card-service h-100 border-0 shadow-sm">
+                <div class="position-relative">
+                  <img
+                    src="img/consulta.jpg"
+                    class="card-img-top"
+                    alt="Veterinario realizando consulta médica a perro"
+                    loading="lazy"
+                  />
+                  <div
+                    class="position-absolute top-0 end-0 badge bg-success m-3"
+                  >
+                    <i class="fas fa-calendar-check me-1"></i>Disponible
+                  </div>
+                </div>
+                <div class="card-body">
+                  <h5 class="card-title">
+                    <i class="fas fa-stethoscope text-primary me-2"></i>Consulta
+                    general
+                  </h5>
+                  <p class="card-text">
+                    Evaluación completa y diagnóstico profesional para mantener
+                    sana a tu mascota con protocolos internacionales.
+                  </p>
+                  <div
+                    class="d-flex justify-content-between align-items-center"
+                  >
+                    <small class="text-success fw-bold">
+                      <i class="fas fa-clock me-1"></i>30-45 min
+                    </small>
+                    <a
+                      href="contacto.html"
+                      class="btn btn-outline-primary btn-sm"
+                    >
+                      <i class="fas fa-phone me-1"></i>Agendar
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+              <div class="card card-service h-100 border-0 shadow-sm">
+                <div class="position-relative">
+                  <img
+                    src="img/vacuna.jpg"
+                    class="card-img-top"
+                    alt="Veterinario aplicando vacuna a gato"
+                    loading="lazy"
+                  />
+                  <div
+                    class="position-absolute top-0 end-0 badge bg-warning m-3"
+                  >
+                    <i class="fas fa-percentage me-1"></i>20% OFF
+                  </div>
+                </div>
+                <div class="card-body">
+                  <h5 class="card-title">
+                    <i class="fas fa-syringe text-success me-2"></i>Vacunación
+                  </h5>
+                  <p class="card-text">
+                    Protección contra enfermedades con vacunas actualizadas y
+                    seguras. Plan personalizado según edad.
+                  </p>
+                  <div
+                    class="d-flex justify-content-between align-items-center"
+                  >
+                    <small class="text-warning fw-bold">
+                      <i class="fas fa-star me-1"></i>Más popular
+                    </small>
+                    <a
+                      href="contacto.html"
+                      class="btn btn-outline-success btn-sm"
+                    >
+                      <i class="fas fa-shield-alt me-1"></i>Proteger
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+              <div class="card card-service h-100 border-0 shadow-sm">
+                <div class="position-relative">
+                  <img
+                    src="img/spa.jpg"
+                    class="card-img-top"
+                    alt="Perro recibiendo baño y peluquería en spa"
+                    loading="lazy"
+                  />
+                  <div class="position-absolute top-0 end-0 badge bg-info m-3">
+                    <i class="fas fa-cut me-1"></i>Spa
+                  </div>
+                </div>
+                <div class="card-body">
+                  <h5 class="card-title">
+                    <i class="fas fa-bath text-info me-2"></i>Baño y peluquería
+                  </h5>
+                  <p class="card-text">
+                    Estilo y limpieza para que tu mascota se vea y se sienta
+                    increíble. Productos premium incluidos.
+                  </p>
+                  <div
+                    class="d-flex justify-content-between align-items-center"
+                  >
+                    <small class="text-info fw-bold">
+                      <i class="fas fa-sparkles me-1"></i>Premium
+                    </small>
+                    <a href="contacto.html" class="btn btn-outline-info btn-sm">
+                      <i class="fas fa-calendar me-1"></i>Reservar
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="text-center mt-5">
+            <div class="row">
+              <div class="col-md-8 mx-auto">
+                <div class="card emergency-card border-0 p-4">
+                  <h4 class="gradient-text mb-3">
+                    <i class="fas fa-clock me-2"></i>Atención 24/7
+                  </h4>
+                  <p class="mb-3">
+                    Para emergencias, estamos disponibles las 24 horas del día,
+                    los 7 días de la semana.
+                  </p>
+                  <a
+                    href="https://wa.me/51924809371"
+                    class="btn btn-hero"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <i class="fas fa-ambulance me-2"></i>Emergencia Ahora
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TESTIMONIOS PREMIUM -->
+      <section id="testimonios" class="py-5 testimonios-section">
+        <div class="container">
+          <div class="text-center mb-5">
+            <span class="badge bg-warning mb-3">
+              <i class="fas fa-comments me-2"></i>Testimonios
+            </span>
+            <h2 class="section-title">Lo que dicen nuestros clientes</h2>
+            <p class="section-subtitle">
+              Miles de familias confían en nosotros para el cuidado de sus
+              mascotas
+            </p>
+          </div>
+
+          <div
+            id="testimoniosCarousel"
+            class="carousel slide"
+            data-bs-ride="carousel"
+            data-bs-interval="2500"
+          >
+            <div class="carousel-indicators">
+              <button
+                type="button"
+                data-bs-target="#testimoniosCarousel"
+                data-bs-slide-to="0"
+                class="active"
+              ></button>
+              <button
+                type="button"
+                data-bs-target="#testimoniosCarousel"
+                data-bs-slide-to="1"
+              ></button>
+              <button
+                type="button"
+                data-bs-target="#testimoniosCarousel"
+                data-bs-slide-to="2"
+              ></button>
+            </div>
+
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <div
+                  class="d-flex flex-column align-items-center justify-content-center p-4"
+                >
+                  <img
+                    src="img/mujer1.jpg"
+                    alt="Mariana González, cliente satisfecha de Pet Medic"
+                    class="testimonio-img mb-4"
+                    loading="lazy"
+                  />
+                  <div class="text-center max-width-600">
+                    <div
+                      class="mb-3"
+                      style="color: var(--accent-yellow); font-size: 1.5rem"
+                    >
+                      <i class="fas fa-star"></i><i class="fas fa-star"></i
+                      ><i class="fas fa-star"></i><i class="fas fa-star"></i
+                      ><i class="fas fa-star"></i>
+                    </div>
+                    <blockquote class="blockquote">
+                      <p class="mb-3 fs-5">
+                        "Excelente atención y muy cariñosos con mi perrita Luna.
+                        El Dr. Carlos es increíble, siempre explica todo con
+                        paciencia. 100% recomendados."
+                      </p>
+                    </blockquote>
+                    <div
+                      class="d-flex align-items-center justify-content-center"
+                    >
+                      <div>
+                        <h6 class="mb-1 fw-bold">Mariana González</h6>
+                        <small class="text-muted">
+                          <i class="fas fa-map-marker-alt me-1"></i>San Martín
+                          de Porres, Lima
+                        </small>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="carousel-item">
+                <div
+                  class="d-flex flex-column align-items-center justify-content-center p-4"
+                >
+                  <img
+                    src="img/hombre1.jpg"
+                    alt="Carlos Mendoza, cliente satisfecho de Pet Medic"
+                    class="testimonio-img mb-4"
+                    loading="lazy"
+                  />
+                  <div class="text-center max-width-600">
+                    <div
+                      class="mb-3"
+                      style="color: var(--accent-yellow); font-size: 1.5rem"
+                    >
+                      <i class="fas fa-star"></i><i class="fas fa-star"></i
+                      ><i class="fas fa-star"></i><i class="fas fa-star"></i
+                      ><i class="fas fa-star"></i>
+                    </div>
+                    <blockquote class="blockquote">
+                      <p class="mb-3 fs-5">
+                        "Mi gato Michi odia los veterinarios, pero aquí entró
+                        súper tranquilo. El ambiente es relajante y todo el
+                        equipo es muy profesional y amable."
+                      </p>
+                    </blockquote>
+                    <div
+                      class="d-flex align-items-center justify-content-center"
+                    >
+                      <div>
+                        <h6 class="mb-1 fw-bold">Carlos Mendoza</h6>
+                        <small class="text-muted">
+                          <i class="fas fa-map-marker-alt me-1"></i>Callao, Lima
+                        </small>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="carousel-item">
+                <div
+                  class="d-flex flex-column align-items-center justify-content-center p-4"
+                >
+                  <img
+                    src="img/mujer2.jpg"
+                    alt="Lucía Paredes, cliente satisfecha de Pet Medic"
+                    class="testimonio-img mb-4"
+                    loading="lazy"
+                  />
+                  <div class="text-center max-width-600">
+                    <div
+                      class="mb-3"
+                      style="color: var(--accent-yellow); font-size: 1.5rem"
+                    >
+                      <i class="fas fa-star"></i><i class="fas fa-star"></i
+                      ><i class="fas fa-star"></i><i class="fas fa-star"></i
+                      ><i class="fas fa-star"></i>
+                    </div>
+                    <blockquote class="blockquote">
+                      <p class="mb-3 fs-5">
+                        "Llevé a Rocky para una cirugía y todo salió perfecto.
+                        Siempre los recomiendo porque realmente cuidan a los
+                        animales con verdadero amor."
+                      </p>
+                    </blockquote>
+                    <div
+                      class="d-flex align-items-center justify-content-center"
+                    >
+                      <div>
+                        <h6 class="mb-1 fw-bold">Lucía Paredes</h6>
+                        <small class="text-muted">
+                          <i class="fas fa-map-marker-alt me-1"></i>Miraflores,
+                          Lima
+                        </small>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIDEO DESTACADO PREMIUM -->
+      <section class="py-5">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-lg-6" data-aos="fade-right">
+              <span class="badge bg-info mb-3">
+                <i class="fas fa-video me-2"></i>Consejos Profesionales
+              </span>
+              <h2 class="section-title text-start">
+                Cómo cuidar a tu engreído
+              </h2>
+              <p class="lead mb-4">
+                Descubre los mejores consejos de nuestros veterinarios expertos
+                para mantener a tu mascota feliz y saludable.
+              </p>
+              <ul class="list-unstyled mb-4">
+                <li class="mb-2">
+                  <i class="fas fa-check-circle text-success me-2"></i>
+                  Nutrición balanceada según la edad
+                </li>
+                <li class="mb-2">
+                  <i class="fas fa-check-circle text-success me-2"></i>
+                  Rutinas de ejercicio apropiadas
+                </li>
+                <li class="mb-2">
+                  <i class="fas fa-check-circle text-success me-2"></i>
+                  Prevención de enfermedades comunes
+                </li>
+                <li class="mb-2">
+                  <i class="fas fa-check-circle text-success me-2"></i>
+                  Cuidados especiales por temporada
+                </li>
+              </ul>
+              <button
+                type="button"
+                class="btn btn-secundario"
+                data-bs-toggle="modal"
+                data-bs-target="#consultaModal"
+              >
+                <i class="fas fa-calendar-plus me-2"></i>Consulta Personalizada
+              </button>
+            </div>
+
+            <div class="col-lg-6" data-aos="fade-left">
+              <div class="position-relative">
+                <div
+                  class="ratio ratio-16x9 mb-4 rounded-4 overflow-hidden shadow-lg glow-green"
+                >
+                  <iframe
+                    src="https://www.youtube.com/embed/TbgB5zH8_3E?si=j4Qi5D2YQ8o9u9W8"
+                    title="Consejos de cuidado para mascotas - Pet Medic"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen
+                    loading="lazy"
+                  ></iframe>
+                </div>
+                <div
+                  class="position-absolute top-0 start-0 badge bg-danger m-3"
+                >
+                  <i class="fas fa-play me-1"></i>NUEVO
+                </div>
+              </div>
+
+              <!-- Video Statistics -->
+              <div class="row g-3 mt-3">
+                <div class="col-4">
+                  <div class="text-center p-3 bg-light rounded-3 counter-card">
+                    <div
+                      class="h5 mb-1 text-primary fw-bold counter-number"
+                      data-target="15000"
+                      data-suffix="+"
+                    >
+                      0
+                    </div>
+                    <small class="text-muted">Visualizaciones</small>
+                  </div>
+                </div>
+                <div class="col-4">
+                  <div class="text-center p-3 bg-light rounded-3 counter-card">
+                    <div
+                      class="h5 mb-1 text-success fw-bold counter-number"
+                      data-target="98"
+                      data-suffix="%"
+                    >
+                      0
+                    </div>
+                    <small class="text-muted">Me Gusta</small>
+                  </div>
+                </div>
+                <div class="col-4">
+                  <div class="text-center p-3 bg-light rounded-3 counter-card">
+                    <div
+                      class="h5 mb-1 text-warning fw-bold counter-number"
+                      data-target="5"
+                      data-suffix="⭐"
+                    >
+                      0
+                    </div>
+                    <small class="text-muted">Rating</small>
+                  </div>
+                </div>
+              </div>
+              
+
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECCIÓN DE UBICACIÓN REESTRUCTURADA -->
+      <section id="contacto" class="py-5">
+        <div class="container">
+          <!-- Encabezado de la sección -->
+          <div class="text-center mb-5">
+            <span class="badge bg-success mb-3">
+              <i class="fas fa-map-marker-alt me-2"></i>Ubicación
+            </span>
+            <h2 class="section-title">Nuestra Ubicación</h2>
+            <p class="section-subtitle">
+              Encuéntranos fácilmente en San Martín de Porres
+            </p>
+          </div>
+
+          <!-- Información de contacto -->
+          <div class="row g-4 mb-5">
+            <div class="col-lg-4 col-md-6">
+              <div class="contact-card text-center p-4">
+                <div class="contact-icon mb-3">
+                  <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <h5 class="fw-bold mb-2">Dirección</h5>
+                <p class="mb-0">
+                  Avenida Alfredo Mendiola 247<br />
+                  San Martín de Porres, Lima - Perú
+                </p>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+              <div class="contact-card text-center p-4">
+                <div class="contact-icon mb-3">
+                  <i class="fas fa-clock"></i>
+                </div>
+                <h5 class="fw-bold mb-2">Horarios</h5>
+                <p class="mb-1"><small>Lun-Vie: 8:00 - 18:00</small></p>
+                <p class="mb-1"><small>Sábados: 9:00 - 14:00</small></p>
+                <p class="mb-0">
+                  <small class="text-danger">Dom: Cerrado</small>
+                </p>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+              <div class="contact-card text-center p-4">
+                <div class="contact-icon mb-3">
+                  <i class="fas fa-phone"></i>
+                </div>
+                <h5 class="fw-bold mb-2">Contacto</h5>
+                <p class="mb-0">
+                  <a
+                    href="tel:+51924809371"
+                    class="text-decoration-none fw-bold"
+                  >
+                    +51 924 809 371
+                  </a>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Mapa y botones de acción -->
+          <div class="row g-4">
+            <div class="col-lg-8">
+              <div class="map-wrapper">
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d9280.8243912118!2d-77.06344786496183!3d-12.036224332184682!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105ced840ef2047%3A0x9ce0b9bf6aae7f78!2sPetmedic%20Veterinaria!5e0!3m2!1ses-419!2spe!4v1750025871183!5m2!1ses-419!2spe"
+                  style="border: 0; width: 100%; height: 100%"
+                  allowfullscreen
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  title="Ubicación Pet Medic"
+                ></iframe>
+              </div>
+            </div>
+
+            <div class="col-lg-4">
+              <div class="action-buttons-wrapper">
+                <h4 class="gradient-text fw-bold mb-4">¿Cómo llegar?</h4>
+                <div class="d-grid gap-4">
+                  <a
+                    href="https://www.google.com/maps/dir//Petmedic+Veterinaria"
+                    target="_blank"
+                    class="btn btn-hero btn-sm"
+                    rel="noopener noreferrer"
+                  >
+                    <i class="fas fa-directions me-3"></i>Ver en Google Maps
+                  </a>
+                  <a
+                    href="https://wa.me/51924809371"
+                    target="_blank"
+                    class="btn btn-secundario btn-sm"
+                    rel="noopener noreferrer"
+                  >
+                    <i class="fab fa-whatsapp me-3"></i>Contactar por WhatsApp
+                  </a>
+                  <a
+                    href="tel:+51924809371"
+                    class="btn btn-outline-primary btn-sm"
+                  >
+                    <i class="fas fa-phone me-3"></i>Llamar Ahora
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- BOTÓN FLOTANTE WHATSAPP PREMIUM -->
+    <a
+      href="https://wa.me/51924809371?text=¡Hola! Me interesa agendar una cita para mi mascota 🐾"
+      class="whatsapp-float"
+      target="_blank"
+      aria-label="Contactar por WhatsApp para agendar cita veterinaria"
+      rel="noopener noreferrer"
+    >
+      <img src="img/wsp.png" alt="Icono de WhatsApp - Contactar para cita" />
+    </a>
+
+    <!-- FOOTER PREMIUM -->
+    <footer class="footer">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6">
+            <div class="d-flex align-items-center mb-4">
+              <img
+                src="img/logo.png"
+                alt="Logo Pet Medic - Veterinaria de confianza"
+                class="me-3 logo-navbar"
+              />
+              <div>
+                <h4 class="fw-bold mb-1 text-warning">Pet Medic</h4>
+                <small class="text-white-50">Veterinaria de confianza</small>
+              </div>
+            </div>
+            <p class="mb-4">
+              Cuidamos a tus mascotas con amor, profesionalismo y experiencia.
+              Más de 10 años brindando salud y bienestar.
+            </p>
+            <div class="social-icons">
+              <a
+                href="https://www.facebook.com/profile.php?id=100011583517172"
+                target="_blank"
+                aria-label="Síguenos en Facebook"
+                rel="noopener noreferrer"
+              >
+                <img src="img/face.png" alt="Icono de Facebook - Síguenos" />
+              </a>
+              <a
+                href="https://www.instagram.com/petmedic.veterinaria/"
+                target="_blank"
+                aria-label="Síguenos en Instagram"
+                rel="noopener noreferrer"
+              >
+                <img src="img/insta.png" alt="Icono de Instagram - Síguenos" />
+              </a>
+              <a
+                href="https://tiktok.com/@petmedic"
+                target="_blank"
+                aria-label="Síguenos en TikTok"
+                rel="noopener noreferrer"
+              >
+                <img src="img/tikitiki.png" alt="Icono de TikTok - Síguenos" />
+              </a>
+              <a
+                href="https://wa.me/51924809371"
+                target="_blank"
+                aria-label="Contactar por WhatsApp"
+                rel="noopener noreferrer"
+              >
+                <img src="img/wsp.png" alt="Icono de WhatsApp - Contactar" />
+              </a>
+            </div>
+          </div>
+          <div class="col-lg-2 col-md-6">
+            <h5 class="fw-bold mb-4 text-warning">
+              <i class="fas fa-sitemap me-2"></i>Secciones
+            </h5>
+            <ul class="list-unstyled">
+              <li class="mb-2">
+                <a
+                  href="nosotros.html"
+                  class="text-white-50 text-decoration-none"
+                >
+                  <i class="fas fa-chevron-right me-2 small"></i>Nosotros
+                </a>
+              </li>
+              <li class="mb-2">
+                <a
+                  href="servicios.html"
+                  class="text-white-50 text-decoration-none"
+                >
+                  <i class="fas fa-chevron-right me-2 small"></i>Servicios
+                </a>
+              </li>
+              <li class="mb-2">
+                <a
+                  href="blog.html"
+                  class="text-white-50 text-decoration-none"
+                >
+                  <i class="fas fa-chevron-right me-2 small"></i>Blog
+                </a>
+              </li>
+              <li class="mb-2">
+                <a
+                  href="contacto.html"
+                  class="text-white-50 text-decoration-none"
+                >
+                  <i class="fas fa-chevron-right me-2 small"></i>Contacto
+                </a>
+              </li>
+              <li class="mb-2">
+                <a
+                  href="ubicacion.html"
+                  class="text-white-50 text-decoration-none"
+                >
+                  <i class="fas fa-chevron-right me-2 small"></i>Ubicación
+                </a>
+              </li>
+            </ul>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <h5 class="fw-bold mb-4 text-warning">
+              <i class="fas fa-map-marker-alt me-2"></i>Ubicación
+            </h5>
+            <div class="mb-3">
+              <p class="mb-2">
+                <i class="fas fa-building me-2 text-warning"></i>
+                Avenida Alfredo Mendiola 247
+              </p>
+              <p class="mb-2">
+                <i class="fas fa-city me-2 text-warning"></i>
+                San Martín de Porres, Lima - Perú
+              </p>
+              <p class="mb-2">
+                <i class="fas fa-mobile-alt me-2 text-warning"></i>
+                <a
+                  href="tel:+51924809371"
+                  class="text-white-50 text-decoration-none"
+                  >+51 924 809 371</a
+                >
+              </p>
+              <p class="mb-2">
+                <i class="fas fa-phone me-2 text-warning"></i>
+                <a
+                  href="tel:+5114558402"
+                  class="text-white-50 text-decoration-none"
+                  >01 455 8402</a
+                >
+              </p>
+            </div>
+            <a
+              href="https://www.google.com/maps/dir//Avenida+Alfredo+Mendiola+247,+San+Mart%C3%ADn+de+Porres,+Lima,+Peru/@-12.0362243,-77.0634479,17z/data=!4m8!4m7!1m0!1m5!1m1!1s0x9105ced840ef2047:0x9ce0b9bf6aae7f78!2m2!1d-77.0634479!2d-12.0362243"
+              class="btn btn-outline-light btn-sm"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fas fa-directions me-2"></i>Ver en Google Maps
+            </a>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <h5 class="fw-bold mb-4 text-warning">
+              <i class="fas fa-clock me-2"></i>Horarios
+            </h5>
+            <div class="schedule-info">
+              <div
+                class="d-flex justify-content-between align-items-center mb-2 p-2 bg-success bg-opacity-10 rounded"
+              >
+                <span><i class="fas fa-calendar me-2"></i>Lun - Vie</span>
+                <span class="badge bg-success">08:00 - 18:00</span>
+              </div>
+              <div
+                class="d-flex justify-content-between align-items-center mb-2 p-2 bg-warning bg-opacity-10 rounded"
+              >
+                <span><i class="fas fa-calendar me-2"></i>Sábados</span>
+                <span class="badge bg-warning text-dark">09:00 - 14:00</span>
+              </div>
+              <div
+                class="d-flex justify-content-between align-items-center mb-3 p-2 bg-danger bg-opacity-10 rounded"
+              >
+                <span><i class="fas fa-calendar me-2"></i>Domingos</span>
+                <span class="badge bg-danger">Cerrado</span>
+              </div>
+            </div>
+            <div class="alert alert-info border-0 small">
+              <i class="fas fa-ambulance me-2"></i>
+              <strong>Emergencias 24/7</strong> disponibles
+            </div>
+          </div>
+        </div>
+        <hr class="my-4" style="border-color: rgba(255, 255, 255, 0.2)" />
+        <div class="row align-items-center">
+          <div class="col-md-8">
+            <p class="mb-0">
+              <i class="fas fa-copyright me-2"></i>
+              2025 Pet Medic. Todos los derechos reservados.
+              <span class="text-warning">Hecho con ❤️ para tu mascota</span>
+            </p>
+          </div>
+          <div class="col-md-4 text-md-end mt-2 mt-md-0">
+            <small class="text-white-50">
+              <i class="fas fa-code me-1"></i>
+              Desarrollado por <span class="text-warning">F Tech Solution</span>
+            </small>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scripts de Bootstrap -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Script de Protección -->
+    <script src="js/protection.js"></script>
+    
+    <!-- Script de Protección Avanzada -->
+    <script src="js/advanced-protection.js"></script>
+    
+    <!-- Configuración de Protección -->
+    <script src="js/protection-config.js"></script>
+
+    <!-- AOS con verificación de carga -->
+    <script
+      src="https://unpkg.com/aos@2.3.4/dist/aos.js"
+      onerror="console.warn('AOS failed to load, animations disabled')"
+    ></script>
+
+    <!-- Custom Scripts -->
+    <script>
+      // Función para inicializar AOS de forma segura
+      function initializeAOS() {
+        if (typeof AOS !== "undefined") {
+          AOS.init({
+            duration: 800,
+            once: true,
+            offset: 100,
+            easing: "ease-out-cubic",
+          });
+          console.log("✅ AOS initialized successfully");
+        } else {
+          console.warn("⚠️ AOS not available, using fallback animations");
+          document.body.classList.add("aos-fallback");
+        }
+      }
+
+      // Loading Screen con verificación
+      window.addEventListener("load", function () {
+        const loadingScreen = document.getElementById("loadingScreen");
+        if (loadingScreen) {
+          setTimeout(() => {
+            loadingScreen.style.opacity = "0";
+            setTimeout(() => {
+              loadingScreen.style.display = "none";
+            }, 500);
+          }, 1000);
+        }
+
+        // Inicializar AOS después de que todo esté cargado
+        setTimeout(initializeAOS, 100);
+      });
+
+      // Navbar Scroll Effect
+      window.addEventListener("scroll", function () {
+        const navbar = document.getElementById("mainNavbar");
+        if (navbar) {
+          if (window.scrollY > 50) {
+            navbar.classList.add("scrolled");
+          } else {
+            navbar.classList.remove("scrolled");
+          }
+        }
+      });
+
+      // Smooth Scrolling mejorado
+      document.addEventListener("DOMContentLoaded", function () {
+        document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+          anchor.addEventListener("click", function (e) {
+            e.preventDefault();
+            const targetId = this.getAttribute("href");
+            const target = document.querySelector(targetId);
+
+            if (target) {
+              const navbarHeight =
+                document.querySelector(".navbar")?.offsetHeight || 80;
+              const offsetTop = target.offsetTop - navbarHeight;
+
+              window.scrollTo({
+                top: offsetTop,
+                behavior: "smooth",
+              });
+            }
+          });
+        });
+      });
+
+      // Enhanced hover effects para cards
+      document.addEventListener("DOMContentLoaded", function () {
+        const cards = document.querySelectorAll(".card-service, .card-value");
+
+        cards.forEach((card) => {
+          card.addEventListener("mouseenter", function () {
+            this.style.transform = "translateY(-12px) scale(1.02)";
+            this.style.transition = "all 0.3s ease";
+          });
+
+          card.addEventListener("mouseleave", function () {
+            this.style.transform = "translateY(0) scale(1)";
+          });
+        });
+      });
+
+      // Form validation con mejor manejo de errores
+      document.addEventListener("DOMContentLoaded", function () {
+        document.querySelectorAll("form").forEach((form) => {
+          form.addEventListener("submit", function (e) {
+            e.preventDefault();
+
+            const submitBtn = this.querySelector('button[type="submit"]');
+            if (!submitBtn) return;
+
+            const originalText = submitBtn.innerHTML;
+            submitBtn.innerHTML =
+              '<i class="fas fa-spinner fa-spin me-2"></i>Enviando...';
+            submitBtn.disabled = true;
+
+            // Simular envío de formulario
+            setTimeout(() => {
+              submitBtn.innerHTML =
+                '<i class="fas fa-check me-2"></i>¡Enviado!';
+              submitBtn.className =
+                submitBtn.className.replace(/btn-\w+/g, "") +
+                " btn btn-success";
+
+              // Reset después de 3 segundos
+              setTimeout(() => {
+                submitBtn.innerHTML = originalText;
+                submitBtn.disabled = false;
+                submitBtn.className = submitBtn.className.replace(
+                  "btn-success",
+                  "btn-hero"
+                );
+                this.reset();
+              }, 3000);
+            }, 2000);
+          });
+        });
+      });
+
+      // CSS dinámico para animaciones
+      const style = document.createElement("style");
+      style.textContent = `
+      @keyframes float {
+        0%, 100% { transform: translateY(0px) rotate(0deg); }
+        50% { transform: translateY(-20px) rotate(5deg); }
+      }
+      
+      .hover-scale {
+        transition: transform 0.3s ease;
+      }
+      
+      .hover-scale:hover {
+        transform: scale(1.1);
+      }
+      
+      .max-width-600 {
+        max-width: 600px;
+      }
+      
+      /* Fallback animations cuando AOS no está disponible */
+      .aos-fallback [data-aos] {
+        opacity: 1 !important;
+        transform: none !important;
+        animation: fadeInUp 0.8s ease-out;
+      }
+      
+      @keyframes fadeInUp {
+        from {
+          opacity: 0;
+          transform: translateY(30px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+    `;
+      document.head.appendChild(style);
+
+      // Log de inicialización
+      console.log("🐾 Pet Medic website loaded successfully!");
+      console.log("💚 Enhanced with premium features");
+    </script>
+
+    <!-- Schema.org JSON-LD for better SEO -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Pet Medic",
+        "alternateName": "Veterinaria Pet Medic",
+        "url": "https://petmedic.com",
+        "logo": "https://petmedic.com/img/logo.png",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+51-924-809-371",
+          "contactType": "customer service",
+          "availableLanguage": "Spanish"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Avenida Alfredo Mendiola 247",
+          "addressLocality": "San Martín de Porres",
+          "addressRegion": "Lima",
+          "postalCode": "15101",
+          "addressCountry": "PE"
+        },
+        "sameAs": [
+          "https://www.facebook.com/petmedic",
+          "https://www.instagram.com/petmedic",
+          "https://wa.me/51924809371"
+        ]
+      }
+    </script>
+
+    <!-- Script personalizado para contadores -->
+    <script src="js/counters.js"></script>
+
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'GA_MEASUREMENT_ID', {
+        page_title: 'Pet Medic - Veterinaria en Lima',
+        page_location: window.location.href,
+        custom_map: {
+          'custom_parameter_1': 'veterinaria',
+          'custom_parameter_2': 'mascotas'
+        }
+      });
+    </script>
+
+    <!-- Service Worker Registration -->
+    <script>
+      // Registrar Service Worker
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function() {
+          navigator.serviceWorker.register('/js/sw.js')
+            .then(function(registration) {
+              console.log('✅ Service Worker registrado exitosamente:', registration.scope);
+              
+              // Verificar actualizaciones
+              registration.addEventListener('updatefound', function() {
+                const newWorker = registration.installing;
+                newWorker.addEventListener('statechange', function() {
+                  if (newWorker.state === 'installed' && navigator.serviceWorker.controller) {
+                    console.log('🔄 Nueva versión disponible');
+                    // Aquí podrías mostrar una notificación al usuario
+                  }
+                });
+              });
+            })
+            .catch(function(error) {
+              console.error('❌ Error al registrar Service Worker:', error);
+            });
+        });
+      }
+
+      // Analytics de eventos personalizados
+      function trackEvent(category, action, label) {
+        if (typeof gtag !== 'undefined') {
+          gtag('event', action, {
+            event_category: category,
+            event_label: label
+          });
+        }
+      }
+
+      // Tracking de interacciones importantes
+      document.addEventListener('DOMContentLoaded', function() {
+        // Tracking de clicks en CTA principales
+        document.querySelectorAll('.btn-hero, .btn-secundario').forEach(btn => {
+          btn.addEventListener('click', function() {
+            trackEvent('CTA', 'click', this.textContent.trim());
+          });
+        });
+
+        // Tracking de clicks en WhatsApp
+        document.querySelectorAll('a[href*="wa.me"]').forEach(link => {
+          link.addEventListener('click', function() {
+            trackEvent('Contact', 'whatsapp_click', 'WhatsApp Contact');
+          });
+        });
+
+        // Tracking de clicks en teléfono
+        document.querySelectorAll('a[href^="tel:"]').forEach(link => {
+          link.addEventListener('click', function() {
+            trackEvent('Contact', 'phone_click', 'Phone Call');
+          });
+        });
+
+        // Tracking de scroll en secciones importantes
+        const sections = ['nosotros', 'servicios', 'testimonios', 'contacto'];
+        const observerOptions = {
+          threshold: 0.5,
+          rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              trackEvent('Engagement', 'section_view', entry.target.id);
+            }
+          });
+        }, observerOptions);
+
+        sections.forEach(sectionId => {
+          const section = document.getElementById(sectionId);
+          if (section) {
+            observer.observe(section);
+          }
+        });
+
+        // Tracking de formularios
+        document.querySelectorAll('form').forEach(form => {
+          form.addEventListener('submit', function() {
+            trackEvent('Form', 'submit', this.id || 'contact_form');
+          });
+        });
+      });
+    </script>
+
+    <!-- MODAL FORMULARIO CONSULTA PERSONALIZADA -->
+    <div
+      class="modal fade"
+      id="consultaModal"
+      tabindex="-1"
+      aria-labelledby="consultaModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="consultaModalLabel">
+              <i class="fas fa-calendar-plus me-2 text-primary"></i>Consulta
+              Personalizada
+            </h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Cerrar"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <form id="formConsultaPersonalizada" autocomplete="off">
+              <div class="mb-3">
+                <label for="nombreConsulta" class="form-label"
+                  >Nombre completo</label
+                >
+                <input
+                  type="text"
+                  class="form-control"
+                  id="nombreConsulta"
+                  name="nombre"
+                  required
+                  maxlength="60"
+                />
+              </div>
+              <div class="mb-3">
+                <label for="emailConsulta" class="form-label"
+                  >Correo electrónico</label
+                >
+                <input
+                  type="email"
+                  class="form-control"
+                  id="emailConsulta"
+                  name="email"
+                  required
+                  maxlength="80"
+                />
+              </div>
+              <div class="mb-3">
+                <label for="telefonoConsulta" class="form-label"
+                  >Teléfono</label
+                >
+                <input
+                  type="tel"
+                  class="form-control"
+                  id="telefonoConsulta"
+                  name="telefono"
+                  required
+                  maxlength="20"
+                  pattern="[0-9+\-() ]+"
+                />
+              </div>
+              <div class="mb-3">
+                <label for="mascotaConsulta" class="form-label"
+                  >Tipo de mascota</label
+                >
+                <select
+                  class="form-select"
+                  id="mascotaConsulta"
+                  name="mascota"
+                  required
+                >
+                  <option value="">Selecciona una opción</option>
+                  <option>Perro</option>
+                  <option>Gato</option>
+                  <option>Otro</option>
+                </select>
+              </div>
+              <div class="mb-3">
+                <label for="mensajeConsulta" class="form-label"
+                  >¿Sobre qué deseas consultar?</label
+                >
+                <textarea
+                  class="form-control"
+                  id="mensajeConsulta"
+                  name="mensaje"
+                  rows="4"
+                  required
+                  maxlength="500"
+                  placeholder="Describe brevemente tu consulta..."
+                ></textarea>
+              </div>
+              <div class="d-grid">
+                <button type="submit" class="btn btn-hero">
+                  Enviar Consulta
+                </button>
+              </div>
+            </form>
+            <div
+              id="consultaExito"
+              class="alert alert-success mt-3 d-none"
+              role="alert"
+            >
+              <i class="fas fa-check-circle me-2"></i>¡Tu consulta fue enviada
+              con éxito! Te contactaremos pronto.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      // Lógica para el formulario de consulta personalizada
+      document.addEventListener("DOMContentLoaded", function () {
+        var form = document.getElementById("formConsultaPersonalizada");
+        var exito = document.getElementById("consultaExito");
+        if (form) {
+          form.addEventListener("submit", function (e) {
+            e.preventDefault();
+            form.classList.add("was-validated");
+            if (form.checkValidity()) {
+              form.classList.remove("was-validated");
+              form.reset();
+              exito.classList.remove("d-none");
+              setTimeout(function () {
+                var modal = bootstrap.Modal.getInstance(
+                  document.getElementById("consultaModal")
+                );
+                if (modal) modal.hide();
+                exito.classList.add("d-none");
+              }, 2500);
+            }
+          });
+        }
+      });
+    </script>
+  </body>
+</html>
